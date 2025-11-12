@@ -36,7 +36,7 @@ https://github.com/user-attachments/assets/7d5925c2-2904-4985-b3a2-a123bf6a2a00
 3. Render the trained agent
 - At the end of training, a video of the trained agent will be created and saved.
   
-## Customization
+## Custom
 Following parameters can be modified in future experiments:
 
 - DoubleDQN(...)
